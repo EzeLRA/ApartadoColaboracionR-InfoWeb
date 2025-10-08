@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía para Colaboradores - R-info Web</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>🚀 Guía para Colaboradores - R-info Web</h1>
+        <p class="subtitle">Pagina en Mantenimiento!</p>
+    </header>
+
+    <main>
+        <section class="welcome">
+            <h2>¡Bienvenidos/as!</h2>
+            <p>Es un placer recibirlos en este espacio y ofrecerles la oportunidad de participar en el proyecto R-info Web. 
+            Aquí encontraran información detallada para contribuir como tambien los diferentes puntos a considerar en parte al desarrollo del mismo.</p>
+        </section>
+
+        <section class="context">
+            <h2>📖 Contexto del Proyecto</h2>
+            
+            <article class="context-item">
+                <h3>🎯 Motivación</h3>
+                <p>[Explica qué problema resuelve el proyecto y por qué existe]</p>
+            </article>
+
+            <article class="context-item">
+                <h3>🔍 Observaciones Técnicas</h3>
+                <ul>
+                    <li>Stack tecnológico principal</li>
+                    <li>Decisiones arquitectónicas importantes</li>
+                    <li>Dependencias clave</li>
+                </ul>
+            </article>
+
+            <article class="context-item">
+                <h3>📊 Prioridades Actuales</h3>
+                <ol>
+                    <li>Funcionalidad crítica #1</li>
+                    <li>Mejora de rendimiento</li>
+                    <li>Experiencia de usuario</li>
+                </ol>
+            </article>
+
+            <article class="context-item">
+                <h3>📈 Visión a Largo Plazo</h3>
+                <p>[Describe hacia dónde va el proyecto y metas futuras]</p>
+            </article>
+        </section>
+
+        <section id="setup" class="contribution-guide">
+            <h2>🛠️ Configuración del Entorno</h2>
+            
+            <div class="step">
+                <h3>1. Fork del Repositorio</h3>
+                <code>git clone https://github.com/tu-usuario/r-info-web.git</code>
+            </div>
+
+            <div class="step">
+                <h3>2. Instalación de Dependencias</h3>
+                <code>npm install  # o el comando correspondiente</code>
+            </div>
+
+            <div class="step">
+                <h3>3. Configuración de Variables de Entorno</h3>
+                <p>Crea un archivo <code>.env</code> con las variables necesarias</p>
+            </div>
+        </section>
+
+        <section id="structure" class="repo-structure">
+            <h2>📁 Estructura del Repositorio</h2>
+            
+            <div class="branch-types">
+                <h3>Ramas Principales</h3>
+                <ul>
+                    <li><strong>main</strong> - Versión estable (ultimo release)</li>
+                    <li><strong>releases</strong> - Versiónes estables y prototipos</li>
+                    <li><strong>develop/*</strong> - Versiones en desarrollo a ser releases
+                        <li><em>experimental</em> - Versiones con caracterer experimental</li>
+                        <li><em>feature</em> - Versiones con funciones implementadas de prueba</li>
+                        <li><em>hotfix</em> - Versiones con correcciones rápidas o especificas</li>
+                    </li>
+
+                </ul>
+            </div>
+
+            <div class="folder-structure">
+                <h3>Estructura de Carpetas</h3>
+                <pre>
+src/
+├── assets/       # Recursos
+├── compilador/   # codigo del compilador
+├── (...)         # La pagina entera con el html y el css :)
+                </pre>
+            </div>
+        </section>
+
+        <section id="workflow" class="workflow">
+            <h2>🔀 Flujo de Trabajo para Contribuir (Por determinar)</h2>
+            
+            <div class="workflow-step">
+                <h3>1. Crear una Rama</h3>
+                <code>git checkout -b feature/nombre-de-la-funcionalidad</code>
+            </div>
+
+            <div class="workflow-step">
+                <h3>2. Desarrollar y Probar</h3>
+                <p>Asegúrate de que los tests pasen y sigue las guías de estilo</p>
+            </div>
+
+            <div class="workflow-step">
+                <h3>3. Crear Pull Request</h3>
+                <p>Describe claramente los cambios y referencia issues relacionados</p>
+            </div>
+
+            <div class="workflow-step">
+                <h3>4. Revisión y Merge</h3>
+                <p>El equipo revisará tu PR y lo mergeará cuando esté listo</p>
+            </div>
+        </section>
+
+        <section id="communication" class="communication">
+            <h2>📞 Medios de Comunicación</h2>
+            
+            <div class="comms-channels">
+                <div class="channel">
+                    <h4>💬 Discord</h4>
+                    <p>Para discusiones rápidas y preguntas</p>
+                </div>
+                
+                <div class="channel">
+                    <h4>📋 GitHub Issues</h4>
+                    <p>Reporte de bugs y solicitud de features</p>
+                </div>
+                
+                <div class="channel">
+                    <h4>📧 Email</h4>
+                    <p>Para temas importantes o privados</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="code-standards">
+            <h2>📝 Estándares de Código</h2>
+            <ul>
+                <li>Sigue las convenciones de nomenclatura establecidas</li>
+                <li>Escribe tests para nuevas funcionalidades</li>
+                <li>Documenta código complejo</li>
+                <li>Mantén commits atómicos y descriptivos</li>
+            </ul>
+        </section>
+
+        <section class="get-started">
+            <h2>🚀 ¿Por Dónde Empezar?</h2>
+            <p>Si eres nuevo, te recomendamos:</p>
+            <ul>
+                <li>Revisar los issues con etiqueta <span class="tag good-first-issue">good-first-issue</span></li>
+                <li>Explorar la documentación existente</li>
+                <li>Unirte a nuestro canal de comunicación</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>EzeLRA</p>
+        <p>¿Tienes preguntas? Puedes consultarlo , tu consulta no molesta.</p>
+        <p>© 2025 R-info Web. Proyecto de código abierto.</p>
+    </footer>
+</body>
+</html>
