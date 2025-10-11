@@ -1,0 +1,77 @@
+/* Estilos generales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Consolas';
+}
+
+header {
+    background-color: #333;
+    color: white;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.welcome {
+    background-color: gray;
+    padding: 20px;
+    text-align: center;
+}
+
+.context {
+    background-color: lightgray;
+    padding: 30px;
+    padding-bottom: 50px;
+    text-align: left;
+}
+
+.context-item {
+    margin-top: 20px;
+}
+
+.contribution-guide {
+    background-color: #f4f4f4;
+    padding: 30px;
+    text-align: left;
+}
+
+.repo-structure {
+    background-color: #2f3494;
+    padding: 30px;
+    text-align: left;
+}
+
+.workflow {
+    background-color: lightgray;
+    padding: 30px;
+    text-align: left;
+}
+
+.communication {
+    background-color: #f4f4f4;
+    padding: 30px;
+    text-align: left;
+}
+
+.code-standards {
+    background-color: lightgray;
+    padding: 30px;
+    padding-bottom: 50px;
+    text-align: left;
+}
+
+.resources {
+    background-color: #f4f4f4;
+    padding: 30px;
+    text-align: left;
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    padding: 30px;
+    text-align: left;
+}
